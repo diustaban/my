@@ -1,0 +1,55 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="BNT1.bg" tvg-name="BNT 1" tvg-logo="https://i.imgur.com/bnt1.png" group-title="Bulgaria News",BNT 1
+http://hls.bnt.bg/live/bnt1/index.m3u8
+#EXTINF:-1 tvg-id="BNT2.bg" tvg-name="BNT 2" tvg-logo="https://i.imgur.com/bnt2.png" group-title="Bulgaria News",BNT 2
+http://hls.bnt.bg/live/bnt2/index.m3u8
+#EXTINF:-1 tvg-id="BNT3.bg" tvg-name="BNT 3" tvg-logo="https://i.imgur.com/bnt3.png" group-title="Bulgaria Regional",BNT 3
+http://hls.bnt.bg/live/bnt3/index.m3u8
+#EXTINF:-1 tvg-id="BTV.bg" tvg-name="bTV HD" tvg-logo="https://btv.bg/images/logo.png" group-title="Bulgaria Entertainment",bTV HD
+https://live.btv.bg/hls/btv.m3u8
+#EXTINF:-1 tvg-id="Nova.bg" tvg-name="Nova TV" tvg-logo="https://nova.bg/logo.png" group-title="Bulgaria Entertainment",Nova TV
+https://nova-stream.cdn.bg/live/nova/index.m3u8
+#EXTINF:-1 tvg-id="Bulgaria24.bg" tvg-name="Bulgaria 24" tvg-logo="https://bgr24.bg/logo.png" group-title="Bulgaria News",Bulgaria 24
+https://bgr24.cdn.bg/hls/live.m3u8
+#EXTINF:-1 tvg-id="CityTV.bg" tvg-name="City TV" tvg-logo="https://citytv.bg/logo.png" group-title="Bulgaria Local",City TV
+https://citytv.stream.bg/live/city/index.m3u8
+#EXTINF:-1 tvg-id="BTK.bg" tvg-name="BTK" tvg-logo="https://btk.bg/logo.png" group-title="Bulgaria Religious",BTK
+http://hls.cdn.bg:2007/fls/vtv/playlist.m3u8
+#EXTINF:-1 tvg-id="LightChannel.bg" tvg-name="Light Channel" tvg-logo="https://lightchannel.bg/logo.png" group-title="Bulgaria Religious",Light Channel
+https://light.stream.bg/hls/light.m3u8
+#EXTINF:-1 tvg-id="AlmaTV.bg" tvg-name="Alma TV" tvg-logo="https://almatv.bg/logo.png" group-title="Bulgaria Local",Alma TV
+https://alma.cdn.bg/live/alma/index.m3u8
+#EXTINF:-1 tvg-id="TV7.bg" tvg-name="TV7" tvg-logo="https://tv7.bg/logo.png" group-title="Bulgaria Religious",TV7
+https://tv7.stream.bg/hls/tv7.m3u8
+#EXTINF:-1 tvg-id="Kanal1.bg" tvg-name="Kanal 1" tvg-logo="https://kanal1.bg/logo.png" group-title="Bulgaria Entertainment",Kanal 1
+https://kanal1.cdn.bg/stream/kanal1.m3u8
+#EXTINF:-1 tvg-id="MagicTV.bg" tvg-name="Magic TV" tvg-logo="https://magictv.bg/logo.png" group-title="Bulgaria Music",Magic TV
+https://magic.stream.bg/live/magic/index.m3u8
+#EXTINF:-1 tvg-id="PlanetaFolk.bg" tvg-name="Planeta Folk" tvg-logo="https://planetafolk.bg/logo.png" group-title="Bulgaria Music",Planeta Folk
+https://planetafolk.cdn.bg/hls/folk.m3u8
+#EXTINF:-1 tvg-id="AutoMotoTV.bg" tvg-name="100% Auto Moto TV" tvg-logo="https://automoto.bg/logo.png" group-title="Bulgaria Auto",100% Auto Moto TV
+http://100automoto.tv:1935/bgtv1/autotv/playlist.m3u8
+#EXTINF:-1 tvg-id="SkatTV.bg" tvg-name="Skat TV" tvg-logo="https://skattv.bg/logo.png" group-title="Bulgaria Local",Skat TV
+https://skat.stream.bg/live/skat/index.m3u8
+#EXTINF:-1 tvg-id="AlfaTV.bg" tvg-name="Alfa TV" tvg-logo="https://alfatv.bg/logo.png" group-title="Bulgaria News",Alfa TV
+https://alfa.cdn.bg/hls/alfa.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkBG.bg" tvg-name="Cartoon Network BG" tvg-logo="https://cartoonnetwork.bg/logo.png" group-title="Bulgaria Kids",Cartoon Network BG
+https://cn-bg.stream.bg/stream/cn.m3u8
+#EXTINF:-1 tvg-id="FoxBG.bg" tvg-name="FOX Bulgaria" tvg-logo="https://fox.bg/logo.png" group-title="Bulgaria Entertainment",FOX Bulgaria
+https://fox-bg.cdn.bg/live/fox.m3u8
+#EXTINF:-1 tvg-id="RTLBulgaria.bg" tvg-name="RTL Bulgaria" tvg-logo="https://rtl.bg/logo.png" group-title="Bulgaria Entertainment",RTL Bulgaria
+https://rtl.stream.bg/hls/rtl.m3u8
+#EXTINF:-1 tvg-id="TravelChannelBG.bg" tvg-name="Travel Channel BG" tvg-logo="https://travel.bg/logo.png" group-title="Bulgaria Lifestyle",Travel Channel BG
+https://travel-bg.cdn.bg/stream/travel.m3u8
+#EXTINF:-1 tvg-id="bTVComedy.bg" tvg-name="bTV Comedy" tvg-logo="https://btvcomedy.bg/logo.png" group-title="Bulgaria Comedy",bTV Comedy
+https://btvcomedy.stream.bg/live/comedy.m3u8
+#EXTINF:-1 tvg-id="24Chasa.bg" tvg-name="24 Chasa TV" tvg-logo="https://24chasa.bg/logo.png" group-title="Bulgaria News",24 Chasa TV
+https://24chasa.cdn.bg/hls/news.m3u8
+#EXTINF:-1 tvg-id="Canal3.bg" tvg-name="Canal 3" tvg-logo="https://canal3.bg/logo.png" group-title="Bulgaria Local",Canal 3
+https://canal3.stream.bg/stream/canal3.m3u8
+#EXTINF:-1 tvg-id="NovaSport.bg" tvg-name="Nova Sport" tvg-logo="https://nova.bg/sport.png" group-title="Bulgaria Sports",Nova Sport
+https://nova-sport.cdn.bg/live/sport.m3u8
+#EXTINF:-1 tvg-id="VibeeTV.bg" tvg-name="Vibee TV" tvg-logo="https://vibee.tv/logo.png" group-title="Bulgaria Music",Vibee TV
+https://vibee.stream.bg/hls/vibee.m3u8
+#EXTINF:-1 tvg-id="WnessTV.bg" tvg-name="Wness TV" tvg-logo="https://wness.tv/logo.png" group-title="Bulgaria Lifestyle",Wness TV
+https://wness103.neterra.tv/wness/wness.smil/playlist.m3u8
